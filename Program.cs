@@ -23,6 +23,14 @@
             // Yes it compiles because internal members can be accessed within the same assembly
 
             #endregion
+            #region Question 3
+            // Add a public string Title; field to Book. Set it and print it from Main.
+
+            book.Title = "Clean Code";
+
+            Console.WriteLine(book.Title);
+
+            #endregion
         }
     }
 }
